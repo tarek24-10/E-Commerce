@@ -144,30 +144,30 @@
     "QuantityInStock": 22
   },
   {
-    "Name": "Asus ROG Phone 8",
-    "Description": "Gaming phone with high refresh rate display and enhanced cooling, 512GB.",
-    "Price": 1099,
-    "PictureUrl": "/images/products/mobile-rog8.png",
-    "Type": "Mobiles",
-    "Brand": "Asus",
-    "QuantityInStock": 14
+    "Name": "30W USB-C Wall Charger",
+    "Description": "Compact single-port GaN charger with USB Power Delivery and a two-prong US plug. Cable sold separately.",
+    "Price": 24.99,
+    "PictureUrl": "/images/products/accessory-gan-charger.webp",
+    "Type": "Accessories",
+    "Brand": "Store Essentials",
+    "QuantityInStock": 60
   },
   {
-    "Name": "Honor Magic6",
-    "Description": "Flagship specs, strong camera performance, 256GB.",
-    "Price": 899,
-    "PictureUrl": "/images/products/mobile-honormagic6.png",
-    "Type": "Mobiles",
-    "Brand": "Honor",
-    "QuantityInStock": 26
+    "Name": "Braided USB-C Cable, 2 m",
+    "Description": "Two-meter graphite USB-C to USB-C cable with a braided jacket and support for up to 60W charging.",
+    "Price": 12.99,
+    "PictureUrl": "/images/products/accessory-braided-cable.webp",
+    "Type": "Accessories",
+    "Brand": "Store Essentials",
+    "QuantityInStock": 105
   },
   {
-    "Name": "Poco X6 Pro",
-    "Description": "Value flagship, great battery and performance, 256GB.",
-    "Price": 349,
-    "PictureUrl": "/images/products/mobile-pocox6pro.png",
-    "Type": "Mobiles",
-    "Brand": "Poco",
-    "QuantityInStock": 58
+    "Name": "True Wireless Earbuds",
+    "Description": "Graphite wireless earbuds with silicone tips, touch controls, and a USB-C charging case.",
+    "Price": 49.99,
+    "PictureUrl": "/images/products/accessory-wireless-earbuds.webp",
+    "Type": "Accessories",
+    "Brand": "Store Essentials",
+    "QuantityInStock": 34
   }
 ]
